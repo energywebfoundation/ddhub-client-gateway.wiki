@@ -1,0 +1,1 @@
+Acquiring an organisational user role for the client gateway
