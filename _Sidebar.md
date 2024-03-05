@@ -1,2 +1,15 @@
-* DDHub Overview
+* [DDHub Concepts](https://github.com/energywebfoundation/ddhub-client-gateway/wiki/DDHub-Concepts)
 * DDHub Guides & Manuals
+  * [Deploying a DDHub Client Gateway](https://github.com/energywebfoundation/ddhub-client-gateway/wiki/Deploying-a-DDHub-Client-Gateway)
+    * [Preparing to set up a client gateway]()
+      * [Acquiring an organisational user role for the client gateway]()
+      * [Deploying the PostgreSQL database]()
+      * [Obtaining key vault access credentials]()
+    * [Deploying a client gateway]()
+      * [Deploying a client gateway using Helm charts]()
+      * [Deploying a client gateway using Docker Compose]()
+    * [Upgrading a client gateway application version]()
+      * [Upgrading a client gateway version using Helm charts]()
+      * [Upgrading a client gateway version using Docker Compose]()
+  * [Configuring a DDHub Client Gateway](https://github.com/energywebfoundation/ddhub-client-gateway/wiki/Preparing-to-set-up-a-client-gateway)
+  * [Using a DDHub Client Gateway for messaging]
