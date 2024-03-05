@@ -1,5 +1,5 @@
 * [DDHub Concepts](https://github.com/energywebfoundation/ddhub-client-gateway/wiki/DDHub-Concepts)
-* DDHub Guides & Manuals
+* [DDHub Guides & Manuals]()
   * [Deploying a DDHub Client Gateway](https://github.com/energywebfoundation/ddhub-client-gateway/wiki/Deploying-a-DDHub-Client-Gateway)
     * [Preparing to set up a client gateway]()
       * [Acquiring an organisational user role for the client gateway]()
@@ -12,4 +12,15 @@
       * [Upgrading a client gateway version using Helm charts]()
       * [Upgrading a client gateway version using Docker Compose]()
   * [Configuring a DDHub Client Gateway](https://github.com/energywebfoundation/ddhub-client-gateway/wiki/Preparing-to-set-up-a-client-gateway)
-  * [Using a DDHub Client Gateway for messaging]
+    * [Setting up user access]()
+      * [Secrets Engine Configuration for enabling AuthN & AuthZ]()
+      * [Enabling AuthN & AuthZ for API-based integrations]()
+    * [Configuring - API key]()
+    * [Configuring - Websocket Mode]()
+    * [Configuring the Address Book]()
+    * [Creating and Managing Topics]()
+    * [Creating and Managing Channels]()
+      * [Large data messaging]()
+      * [Example channels]()
+    * [Managing other client gateway settings]()
+  * [Using a DDHub Client Gateway for messaging]()
