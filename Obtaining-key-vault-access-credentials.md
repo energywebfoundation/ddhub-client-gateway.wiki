@@ -1,1 +1,0 @@
- Obtaining key vault access credentials
