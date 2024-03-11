@@ -1,1 +1,0 @@
-Deploying a DDHub Client Gateway
