@@ -1,1 +1,0 @@
-Preparing to set up a client gateway
